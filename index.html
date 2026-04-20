@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Reid's Photos" />
+    <meta
+      name="description"
+      content="A private-link-safe personal gallery launcher for Google Photos destinations."
+    />
+    <title>Reid's Photos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Personal Gallery</p>
+        <h1>Reid's Photos</h1>
+      </header>
+
+      <section class="shortcut-section" aria-labelledby="shortcuts-title">
+        <h2 id="shortcuts-title" class="section-title">Shortcuts</h2>
+        <div class="shortcut-row">
+          <a class="shortcut-pill" href="/go/gallery" target="_blank" rel="noreferrer">
+            <span>Gallery</span>
+            <span class="shortcut-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="shortcut-pill" href="/go/all-albums" target="_blank" rel="noreferrer">
+            <span>All Albums</span>
+            <span class="shortcut-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="shortcut-pill" href="/go/insurance" target="_blank" rel="noreferrer">
+            <span>Insurance</span>
+            <span class="shortcut-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="shortcut-pill" href="/go/reids-license" target="_blank" rel="noreferrer">
+            <span>Reid's License</span>
+            <span class="shortcut-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="shortcut-pill" href="/go/library-card" target="_blank" rel="noreferrer">
+            <span>Library Card</span>
+            <span class="shortcut-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="albums-section" aria-labelledby="albums-title">
+        <h2 id="albums-title" class="section-title">Albums</h2>
+
+        <div class="album-grid">
+          <a class="album-card" href="/go/layla-lucy" target="_blank" rel="noreferrer">
+            <span class="album-media">
+              <img src="/img/layla-lucy" alt="" loading="lazy" />
+            </span>
+            <span class="album-title">Layla &amp; Lucy</span>
+          </a>
+
+          <a class="album-card album-card-important" href="/go/important-things" target="_blank" rel="noreferrer">
+            <span class="album-media">
+              <img src="/img/important-things" alt="" loading="lazy" />
+            </span>
+            <span class="doc-mask important-mask-one" aria-hidden="true"></span>
+            <span class="doc-mask important-mask-two" aria-hidden="true"></span>
+            <span class="doc-mask important-mask-three" aria-hidden="true"></span>
+            <span class="doc-mask important-mask-four" aria-hidden="true"></span>
+            <span class="important-mask-five" aria-hidden="true"></span>
+            <span class="album-title">Important Things</span>
+          </a>
+
+          <a class="album-card" href="/go/piersmas" target="_blank" rel="noreferrer">
+            <span class="album-media">
+              <img src="/img/piersmas" alt="" loading="lazy" />
+            </span>
+            <span class="album-title">Piersmas</span>
+          </a>
+
+          <a class="album-card" href="/go/doofuses" target="_blank" rel="noreferrer">
+            <span class="album-media">
+              <img src="/img/doofuses" alt="" loading="lazy" />
+            </span>
+            <span class="album-title">Doofuses</span>
+          </a>
+
+          <a class="album-card" href="" aria-disabled="true">
+            <span class="album-media">
+              <img src="/img/julies-photos" alt="" loading="lazy" />
+            </span>
+            <span class="album-title">Julie's Photos</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

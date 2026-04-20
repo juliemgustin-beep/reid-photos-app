@@ -1,0 +1,15 @@
+name = "reid-photos-worker"
+main = "src/index.js"
+compatibility_date = "2026-04-20"
+
+# Copy this file to worker/wrangler.toml for local deployment.
+# Keep worker/wrangler.toml out of Git because it may contain account-specific settings.
+
+# If you use a custom domain, add routes here in your local ignored wrangler.toml.
+# routes = [
+#   { pattern = "photos.example.com/*", zone_name = "example.com" }
+# ]
+
+[[r2_buckets]]
+binding = "PHOTOS_BUCKET"
+bucket_name = "reid-photos-private"
